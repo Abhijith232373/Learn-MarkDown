@@ -68,3 +68,58 @@
 | Kyle | 28 | Hi |
 
 | Sally | 45 | Bye |
+
+# Basic Text Elements
+
+
+
+# Head 1
+
+## Head 2
+
+### Head 3 
+
+#### Head 4
+
+##### Head 5
+
+###### Head 6
+
+# Links..
+
+[Label](https://url.com)
+
+[Relative](/other-page)
+
+[Id](#my-id)
+
+<https://url.com>
+
+https://extended.com
+
+# Horizontal Rule
+
+Needs new lines between
+
+
+---
+
+***
+
+# text styles
+
+**Bold**
+
+*italic*
+
+~~Strikethrough~~
+
+
+
+
+
+
+
+
+
+
